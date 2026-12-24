@@ -49,7 +49,7 @@ export function ContactInfo() {
           </h3>
         </div>
         <ul className="space-y-4">
-          <li className="flex items-start gap-3 group">
+          {/* <li className="flex items-start gap-3 group">
             <div className="p-2 rounded-xl bg-brand-gold/10 group-hover:bg-brand-orange/20 transition-colors">
               <Mail className="h-5 w-5 text-brand-gold group-hover:text-brand-orange transition-colors" />
             </div>
@@ -62,7 +62,7 @@ export function ContactInfo() {
                 {CONTACT.email}
               </a>
             </div>
-          </li>
+          </li> */}
           <li className="flex items-start gap-3 group">
             <div className="p-2 rounded-xl bg-brand-gold/10 group-hover:bg-brand-orange/20 transition-colors">
               <MapPin className="h-5 w-5 text-brand-gold group-hover:text-brand-orange transition-colors" />
